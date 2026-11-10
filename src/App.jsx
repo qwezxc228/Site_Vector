@@ -2,13 +2,10 @@ import DetailLanding from './DetailLanding.jsx';
 import { Capacitor } from '@capacitor/core';
 import React, { useState, useRef, useEffect } from 'react';
 const locationsData = [
-  { id: 0, name: "Жуков проезд 15Ас2", lat: 55.72344, lng: 37.63880, phone: "+7 (985) 018-78-78" },
-  { id: 1, name: "Жуков проезд 19", lat: 55.72282, lng: 37.64152, phone: "+7 (985) 018-78-78" },
-  { id: 2, name: "Садовнический проезд", lat: 55.74375, lng: 37.63345, phone: "+7 (985) 018-78-78" },
-  { id: 4, name: "ул. Рассветная аллея 5А", lat: 55.74157, lng: 37.80564, phone: "+7 (916) 758-47-46" },
-  { id: 5, name: "Клемента Готвальда 4б", lat: 55.42099, lng: 37.53168, phone: "+7 (952) 349-60-52" },
-  { id: 6, name: "Пятницкое шоссе", lat: 55.85000, lng: 37.35000, phone: "+7 (985) 018-78-78" },
-  { id: 7, name: "Тестовская 10", lat: 55.75180, lng: 37.53265, phone: "+7 (929) 540-33-35" }
+  { id: 0, priceIndex: 0, name: "Жуков проезд 15", lat: 55.72344, lng: 37.63880, phone: "+7 (985) 018-78-78" },
+  { id: 1, priceIndex: 1, name: "Жуков проезд 19", lat: 55.72282, lng: 37.64152, phone: "+7 (985) 018-78-78" },
+  { id: 4, priceIndex: 4, name: "Рассветная аллея 5А", lat: 55.74157, lng: 37.80564, phone: "+7 (916) 758-47-46" },
+  { id: 8, priceIndex: 0, name: "Архитектора Власова 71к1", lat: 55.659322, lng: 37.532205, phone: "+7 (985) 018-78-78" }
 ];
 
 const pricesData = [
@@ -1470,8 +1467,8 @@ useEffect(() => {
     if (overlay) overlay.remove();
   };
 }, [showGame]);
-  const currentPrices = pricesData[currentLocationIndex] || pricesData[0];
   const currentLocation = locationsData[currentLocationIndex] || locationsData[0];
+  const currentPrices = pricesData[currentLocation.priceIndex] || pricesData[0];
   const currentRouteUrl = `https://yandex.ru/maps/?rtext=~${currentLocation.lat}%2C${currentLocation.lng}&rtt=auto`;
   const currentMapEmbedUrl = `https://yandex.ru/map-widget/v1/?ll=${currentLocation.lng}%2C${currentLocation.lat}&mode=search&pt=${currentLocation.lng},${currentLocation.lat},pm2rdm&z=13`;
 
