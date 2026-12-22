@@ -5,7 +5,7 @@ const locationsData = [
   { id: 0, priceIndex: 0, name: "Жуков проезд 15", lat: 55.72344, lng: 37.63880, phone: "+7 (985) 018-78-78" },
   { id: 1, priceIndex: 1, name: "Жуков проезд 19", lat: 55.72282, lng: 37.64152, phone: "+7 (985) 018-78-78" },
   { id: 4, priceIndex: 4, name: "Рассветная аллея 5А", lat: 55.74157, lng: 37.80564, phone: "+7 (916) 758-47-46" },
-  { id: 8, priceIndex: 0, name: "Архитектора Власова 71к1", lat: 55.659322, lng: 37.532205, phone: "+7 (985) 018-78-78" }
+  { id: 8, priceIndex: 2, name: "Архитектора Власова 71к1", lat: 55.659322, lng: 37.532205, phone: "+7 (985) 018-78-78" }
 ];
 
 const pricesData = [
